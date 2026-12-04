@@ -482,23 +482,13 @@ AI Systems student at Vilnius Tech University with a strong interest in Artifici
     </div>
 
     <div class="container">
-       <div class="row">
+       <div class="row" id="skill-board">
 
     <!-- Planned Skills -->
     <div class="col-lg-4">
     <h3>Planned</h3>
 
-    <div class="skill-card">
-        <h4>JavaScript</h4>
-        <p>Status: Planned</p>
-        <span>40 XP</span>
-    </div>
-
-    <div class="skill-card">
-    <h4>React</h4>
-    <p>Status: Planned</p>
-    <span>40 XP</span>
-</div>
+  <div id="planned-skills"></div>
         
     </div>
 
@@ -506,17 +496,8 @@ AI Systems student at Vilnius Tech University with a strong interest in Artifici
     
 <div class="col-lg-4">
     <h3>In Progress</h3>
+<div id="in-progress-skills"></div>
 
-    <div class="skill-card">
-        <h4>Python</h4>
-        <p>Status: In Progress</p>
-        <span>60 XP</span>
-    </div>
-    <div class="skill-card">
-    <h4>Machine Learning</h4>
-    <p>Status: In Progress</p>
-    <span>60 XP</span>
-</div>
 
 </div>
 
@@ -524,16 +505,7 @@ AI Systems student at Vilnius Tech University with a strong interest in Artifici
 <div class="col-lg-4">
     <h3>Completed</h3>
 
-    <div class="skill-card">
-        <h4>HTML</h4>
-        <p>Status: Completed</p>
-        <span>50 XP</span>
-    </div>
-<div class="skill-card">
-    <h4>CSS</h4>
-    <p>Status: Completed</p>
-    <span>50 XP</span>
-</div>
+   <div id="completed-skills"></div>
 </div>
 </div>
 </div>
@@ -543,17 +515,17 @@ AI Systems student at Vilnius Tech University with a strong interest in Artifici
 
         <div class="col-lg-4">
             <h3>Total XP</h3>
-            <p id="total-xp">250 XP</p>
+            <p id="total-xp">100 XP</p>
         </div>
 
         <div class="col-lg-4">
             <h3>Level</h3>
-            <p id="user-level">3</p>
+            <p id="user-level">2</p>
         </div>
 
         <div class="col-lg-4">
             <h3>Rank</h3>
-            <p id="user-rank">Specialist</p>
+            <p id="user-rank">Trainee</p>
         </div>
 
     </div>
@@ -561,27 +533,27 @@ AI Systems student at Vilnius Tech University with a strong interest in Artifici
 <div class="xp-progress">
     <h3>XP Progress</h3>
 
-    <div class="progress-track">
-        <div class="progress-fill"></div>
+    <div class="progress-track" id="xp-progress-track" role="progressbar" aria-label="Progress within current level" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+        <div class="progress-fill" id="xp-progress-fill"></div>
     </div>
 
-    <p>250 / 300 XP</p>
+    <p id="xp-progress-label">50 / 100 XP toward Level 3</p>
 </div>
 <!-- Skill Statistics -->
 <div class="skill-statistics">
     <div class="stat-card">
         <h3>Total Skills</h3>
-        <p>6</p>
+        <p id="total-skills">6</p>
     </div>
 
     <div class="stat-card">
         <h3>Completed Skills</h3>
-        <p>2</p>
+        <p id="completed-skills-count">2</p>
     </div>
 
     <div class="stat-card">
         <h3>Completion</h3>
-        <p>33.33%</p>
+        <p id="completion-rate">33.33%</p>
     </div>
 </div>
 </div>
@@ -628,7 +600,7 @@ AI Systems student at Vilnius Tech University with a strong interest in Artifici
 
           <div class="col-lg-8">
           
-<form id="lab11-form" data-aos="fade-up">
+<form id="lab11-form" class="php-email-form" data-aos="fade-up">
   <div class="row gy-4">
 
     <div class="col-md-6">
@@ -674,7 +646,7 @@ AI Systems student at Vilnius Tech University with a strong interest in Artifici
    <div class="col-md-12 text-center">
     <button type="submit" id="submit-btn" class="btn btn-primary" disabled>
         Submit
-
+        
     </button>
 
     <button type="button" id="clear-btn" class="btn btn-secondary">
