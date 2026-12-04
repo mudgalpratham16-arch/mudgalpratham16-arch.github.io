@@ -627,35 +627,71 @@ AI Systems student at Vilnius Tech University with a strong interest in Artifici
           </div>
 
           <div class="col-lg-8">
-            <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
-              <div class="row gy-4">
+          
+<form id="lab11-form" data-aos="fade-up">
+  <div class="row gy-4">
 
-                <div class="col-md-6">
-                  <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
-                </div>
+    <div class="col-md-6">
+      <input type="text" name="firstName" class="form-control"
+             placeholder="First Name" required>
+    </div>
 
-                <div class="col-md-6 ">
-                  <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
-                </div>
+    <div class="col-md-6">
+      <input type="text" name="lastName" class="form-control"
+             placeholder="Last Name" required>
+    </div>
 
-                <div class="col-md-12">
-                  <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
-                </div>
+    <div class="col-md-6">
+      <input type="email" name="email" class="form-control"
+             placeholder="Your Email" required>
+    </div>
 
-                <div class="col-md-12">
-                  <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
-                </div>
+    <div class="col-md-6">
+      <input type="tel" name="phone" class="form-control"
+             placeholder="Phone Number" required>
+    </div>
 
-                <div class="col-md-12 text-center">
-                  <div class="loading">Loading</div>
-                  <div class="error-message"></div>
-                  <div class="sent-message">Your message has been sent. Thank you!</div>
+    <div class="col-md-12">
+      <input type="text" name="address" class="form-control"
+             placeholder="Your Address" required>
+    </div>
 
-                  <button type="submit">Send Message</button>
-                </div>
+    <div class="col-md-4">
+      <input type="number" name="rating1" class="form-control"
+             placeholder="Rating 1 (1-10)" min="1" max="10" required>
+    </div>
 
-              </div>
-            </form>
+    <div class="col-md-4">
+      <input type="number" name="rating2" class="form-control"
+             placeholder="Rating 2 (1-10)" min="1" max="10" required>
+    </div>
+
+    <div class="col-md-4">
+      <input type="number" name="rating3" class="form-control"
+             placeholder="Rating 3 (1-10)" min="1" max="10" required>
+    </div>
+
+   <div class="col-md-12 text-center">
+    <button type="submit" id="submit-btn" class="btn btn-primary" disabled>
+        Submit
+
+    </button>
+
+    <button type="button" id="clear-btn" class="btn btn-secondary">
+        Clear
+    </button>
+</div>
+  </div>
+</form>
+<div class="container mt-4 mb-5"
+     style="position: relative; clear: both; display: block; min-height: 100px;">
+
+    <div id="form-result"></div>
+    <div id="average-result" class="mt-4"></div>
+
+</div>
+
+</div>
           </div><!-- End Contact Form -->
 
         </div>
@@ -712,7 +748,7 @@ AI Systems student at Vilnius Tech University with a strong interest in Artifici
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
-
+  <script src="assets/js/custom.js"></script>
 </body>
 
 </html>
